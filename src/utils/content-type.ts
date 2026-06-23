@@ -1,0 +1,95 @@
+export enum ContentType {
+    // Application
+    JSON = "application/json",
+    XML = "application/xml",
+    TEXT_XML = "application/text-xml",
+    FORM_URLENCODED = "application/x-www-form-urlencoded",
+    FORM_DATA = "multipart/form-data",
+    JAVASCRIPT = "application/javascript",
+    PDF = "application/pdf",
+    ZIP = "application/zip",
+    GZIP = "application/gzip",
+    OCTET_STREAM = "application/octet-stream",
+    MSWORD = "application/msword",
+    MSWORDX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    EXCEL = "application/vnd.ms-excel",
+    EXCELX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    POWERPOINT = "application/vnd.ms-powerpoint",
+    POWERPOINTX = "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    JSON_PATCH = "application/json-patch+json",
+    MERGE_PATCH = "application/merge-patch+json",
+    PROBLEM_JSON = "application/problem+json",
+    PROBLEM_XML = "application/problem+xml",
+    
+    // Text
+    TEXT = "text/plain",
+    HTML = "text/html",
+    CSS = "text/css",
+    CSV = "text/csv",
+    MARKDOWN = "text/markdown",
+    TEXT_JAVASCRIPT = "text/javascript",
+    TEXT_XML_ALT = "text/xml",
+    TEXT_EVENT_STREAM = "text/event-stream",
+    TEXT_CALENDAR = "text/calendar",
+    
+    // Image
+    JPEG = "image/jpeg",
+    PNG = "image/png",
+    GIF = "image/gif",
+    BMP = "image/bmp",
+    WEBP = "image/webp",
+    SVG = "image/svg+xml",
+    ICO = "image/x-icon",
+    TIFF = "image/tiff",
+    AVIF = "image/avif",
+    
+    // Audio
+    MP3 = "audio/mpeg",
+    WAV = "audio/wav",
+    OGG_AUDIO = "audio/ogg",
+    AAC = "audio/aac",
+    MIDI = "audio/midi",
+    
+    // Video
+    MP4 = "video/mp4",
+    MPEG = "video/mpeg",
+    OGG_VIDEO = "video/ogg",
+    WEBM = "video/webm",
+    AVI = "video/x-msvideo",
+    MOV = "video/quicktime",
+    WMV = "video/x-ms-wmv",
+    FLV = "video/x-flv",
+    THREE_GP = "video/3gpp",
+    
+    // Font
+    WOFF = "font/woff",
+    WOFF2 = "font/woff2",
+    TTF = "font/ttf",
+    OTF = "font/otf",
+    
+    // Others
+    EVENT_STREAM = "text/event-stream",
+    GRAPHQL = "application/graphql",
+    PROTOBUF = "application/protobuf",
+    MSGPACK = "application/msgpack",
+    CBOR = "application/cbor",
+    YAML = "application/yaml",
+    TOML = "application/toml",
+    RDF = "application/rdf+xml",
+    ATOM = "application/atom+xml",
+    RSS = "application/rss+xml",
+    SOAP = "application/soap+xml",
+    XHTML = "application/xhtml+xml",
+    JSONLD = "application/ld+json",
+    HAL_JSON = "application/hal+json",
+    HAL_XML = "application/hal+xml",
+    COLLECTION_JSON = "application/vnd.collection+json",
+    SIREN = "application/vnd.siren+json",
+    JSON_API = "application/vnd.api+json",
+    JSON_SCHEMA = "application/schema+json",
+    
+    // Deprecated/Alternate
+    TEXT_PLAIN = "text/plain",
+    APP_JSON = "application/json",
+    APP_XML = "application/xml"
+}
